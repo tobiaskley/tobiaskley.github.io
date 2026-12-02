@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Neuigkeiten on Tobias Kley</title>
+		<link>https://tobiaskley.de/de/news/</link>
+		<description>Recent content in Neuigkeiten on Tobias Kley</description>
+		<generator>Hugo</generator>
+		<language>de</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 30 Sep 2026 11:15:00 +0200</lastBuildDate>
+		
+			<atom:link href="https://tobiaskley.de/de/news/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Gast: Yuichi Goto, Kyushu University</title>
+				<link>https://tobiaskley.de/de/news/2026/09/visitor-goto/</link>
+				<pubDate>Wed, 30 Sep 2026 11:15:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2026/09/visitor-goto/</guid>
+				<description>&lt;p&gt;Vom 28. September bis 2. Oktober 2026 war &lt;a href=&#34;https://www2.math.kyushu-u.ac.jp/~yuichi.goto/&#34;&gt;Yuichi Goto&lt;/a&gt; (Kyushu University, Japan) mein Gast in Göttingen. Am 30. September hielt er im Stochastischen Kolloquium des Instituts für Mathematische Stochastik einen Vortrag zum Thema &lt;i lang=&#34;en&#34;&gt;On parametric spectral inference for heavy-tailed time series&lt;/i&gt;. Während seines Besuchs haben wir unsere Zusammenarbeit zu kopulabasierten Spektralmethoden fortgesetzt, die mit unserem gemeinsamen Artikel &lt;a href=&#34;https://doi.org/10.1214/22-AOS2240&#34;&gt;The Integrated Copula Spectrum&lt;/a&gt; (Annals of Statistics, 2022) begann.&lt;/p&gt;&#xA;&lt;img src=&#34;https://tobiaskley.de/images/news/2026-09-30-goto-gauss.jpg&#34; alt=&#34;Yuichi Goto und Tobias Kley vor dem Grabmal von Carl Friedrich Gauß in Göttingen&#34; width=&#34;450&#34;&gt;&#xA;&lt;p&gt;&lt;em&gt;Mit Yuichi Goto am Grab von Carl Friedrich Gauß in Göttingen: ein Muss für alle, die Statistik betreiben und die Stadt besuchen, und ein passender Ort für zwei Statistiker, die sich damit beschäftigen, was passiert, wenn Daten nicht gaußverteilt sind.&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Eingeladener Vortrag, Statistische Woche 2026, Essen</title>
+				<link>https://tobiaskley.de/de/news/2026/09/talk-statistische-woche/</link>
+				<pubDate>Thu, 10 Sep 2026 15:00:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2026/09/talk-statistische-woche/</guid>
+				<description>&lt;p&gt;Ich war einer der eingeladenen Vortragenden der &lt;a href=&#34;https://statistische-woche.de/&#34;&gt;Statistischen Woche 2026&lt;/a&gt;, die vom 8. bis 11. September 2026 an der Universität Duisburg-Essen stattfand. In der Session &lt;i lang=&#34;en&#34;&gt;Statistical Theory and Methods&lt;/i&gt; habe ich &lt;i lang=&#34;en&#34;&gt;Spectral Mean Estimators of Time Series: Finite Sample Distributional Approximations&lt;/i&gt; vorgestellt, eine gemeinsame Arbeit mit &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt; und &lt;a href=&#34;https://www.mas.ucy.ac.cy/stathisp/&#34;&gt;Efstathios Paparoditis&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;https://tobiaskley.de/images/news/2026-09-10-statistische-woche-full.jpg&#34; alt=&#34;Flagge der Statistischen Woche an der Universität Duisburg-Essen&#34; width=&#34;450&#34;&gt;</description>
+			</item>
+			<item>
+				<title>Vortrag, Workshop on Stein&#39;s Method and Networks, Oxford</title>
+				<link>https://tobiaskley.de/de/news/2026/07/talk-oxford/</link>
+				<pubDate>Fri, 03 Jul 2026 10:30:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2026/07/talk-oxford/</guid>
+				<description>&lt;p&gt;Vom 29. Juni bis 3. Juli 2026 habe ich am &lt;a href=&#34;https://sites.google.com/view/oxford-workshop-stein-networks/home&#34;&gt;Workshop on Stein&amp;rsquo;s Method and Networks&lt;/a&gt; am Department of Statistics der University of Oxford teilgenommen. &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt; und ich haben unsere gemeinsame Arbeit mit &lt;a href=&#34;https://www.mas.ucy.ac.cy/stathisp/&#34;&gt;Efstathios Paparoditis&lt;/a&gt; in zwei aufeinanderfolgenden Vorträgen vorgestellt: Andreas sprach über &lt;i lang=&#34;en&#34;&gt;Finite sample distributional approximations for spectral mean estimators of time series&lt;/i&gt;, ich anschließend über &lt;i lang=&#34;en&#34;&gt;Finite sample distributional approximations for spectral density estimators&lt;/i&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;https://tobiaskley.de/images/news/2026-07-03-oxford.jpg&#34; alt=&#34;Tobias Kley und Andreas Anastasiou vor der Projektionsleinwand im Department of Statistics, University of Oxford&#34; width=&#34;450&#34;&gt;&#xA;&lt;p&gt;&lt;em&gt;Mit Andreas Anastasiou nach unseren Vorträgen.&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vortrag an der Universität Zypern</title>
+				<link>https://tobiaskley.de/de/news/2025/11/talk-u-cyprus/</link>
+				<pubDate>Wed, 12 Nov 2025 11:00:00 +0100</pubDate>
+				<guid>https://tobiaskley.de/de/news/2025/11/talk-u-cyprus/</guid>
+				<description>&lt;p&gt;Ich habe heute im Seminar des &lt;a href=&#34;https://www.ucy.ac.cy/mas/?lang=en&#34;&gt;Department of Mathematics and Statistics&lt;/a&gt; der Universität Zypern über „&lt;span lang=&#34;en&#34;&gt;Wasserstein distance bounds for spectral means of stationary time series&lt;/span&gt;“ vorgetragen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Artikel angenommen, Journal of the Royal Statistical Society: Series B</title>
+				<link>https://tobiaskley.de/de/news/2025/05/paper-accepted/</link>
+				<pubDate>Wed, 07 May 2025 08:00:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2025/05/paper-accepted/</guid>
+				<description>&lt;p&gt;Der Artikel &lt;a href=&#34;https://arxiv.org/abs/2402.06915&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Detection and inference of changes in high-dimensional linear regression with non-sparse structures&lt;/span&gt;&lt;/a&gt; wurde heute vom &lt;a href=&#34;https://academic.oup.com/jrsssb&#34;&gt;Journal of the Royal Statistical Society: Series B&lt;/a&gt; zur Veröffentlichung angenommen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vortrag auf der CMStatistics</title>
+				<link>https://tobiaskley.de/de/news/2024/12/talk-cmstatistics/</link>
+				<pubDate>Sun, 15 Dec 2024 18:00:00 +0100</pubDate>
+				<guid>https://tobiaskley.de/de/news/2024/12/talk-cmstatistics/</guid>
+				<description>&lt;p&gt;Ich habe heute auf der &lt;a href=&#34;https://www.cmstatistics.org/CFECMStatistics2024/&#34;&gt;18th International Conference on Computational and Financial Econometrics (CFE) and Computational and Methodological Statistics (CMStatistics)&lt;/a&gt; in der Session CO236 &lt;i lang=&#34;en&#34;&gt;Recent advances in machine learning in econometrics&lt;/i&gt; über &lt;a href=&#34;https://arxiv.org/abs/2409.08863&#34;&gt;Change point analysis with irregular signals&lt;/a&gt; vorgetragen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vortrag an der Universität Zypern</title>
+				<link>https://tobiaskley.de/de/news/2024/10/talk-u-cyprus/</link>
+				<pubDate>Wed, 02 Oct 2024 11:00:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2024/10/talk-u-cyprus/</guid>
+				<description>&lt;p&gt;Ich habe heute im Seminar des &lt;a href=&#34;https://www.ucy.ac.cy/mas/?lang=en&#34;&gt;Department of Mathematics and Statistics&lt;/a&gt; der Universität Zypern über &lt;a href=&#34;https://arxiv.org/abs/2409.08863&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Change point analysis with irregular signals&lt;/span&gt;&lt;/a&gt; vorgetragen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Artikel angenommen, Annals of Statistics</title>
+				<link>https://tobiaskley.de/de/news/2024/09/paper-accepted/</link>
+				<pubDate>Wed, 11 Sep 2024 15:00:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2024/09/paper-accepted/</guid>
+				<description>&lt;p&gt;Der Artikel &lt;a href=&#34;https://arxiv.org/abs/2409.08863&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Change point analysis with irregular signals&lt;/span&gt;&lt;/a&gt; wurde heute von den &lt;a href=&#34;https://imstat.org/journals-and-publications/annals-of-statistics/annals-of-statistics-future-papers/&#34;&gt;Annals of Statistics&lt;/a&gt; zur Veröffentlichung angenommen.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

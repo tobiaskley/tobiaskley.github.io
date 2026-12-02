@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tobias Kley</title>
+		<link>https://tobiaskley.de/de/</link>
+		<description>Recent content on Tobias Kley</description>
+		<generator>Hugo</generator>
+		<language>de</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 30 Sep 2026 11:15:00 +0200</lastBuildDate>
+		
+			<atom:link href="https://tobiaskley.de/de/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Gast: Yuichi Goto, Kyushu University</title>
+				<link>https://tobiaskley.de/de/news/2026/09/visitor-goto/</link>
+				<pubDate>Wed, 30 Sep 2026 11:15:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2026/09/visitor-goto/</guid>
+				<description>&lt;p&gt;Vom 28. September bis 2. Oktober 2026 war &lt;a href=&#34;https://www2.math.kyushu-u.ac.jp/~yuichi.goto/&#34;&gt;Yuichi Goto&lt;/a&gt; (Kyushu University, Japan) mein Gast in Göttingen. Am 30. September hielt er im Stochastischen Kolloquium des Instituts für Mathematische Stochastik einen Vortrag zum Thema &lt;i lang=&#34;en&#34;&gt;On parametric spectral inference for heavy-tailed time series&lt;/i&gt;. Während seines Besuchs haben wir unsere Zusammenarbeit zu kopulabasierten Spektralmethoden fortgesetzt, die mit unserem gemeinsamen Artikel &lt;a href=&#34;https://doi.org/10.1214/22-AOS2240&#34;&gt;The Integrated Copula Spectrum&lt;/a&gt; (Annals of Statistics, 2022) begann.&lt;/p&gt;&#xA;&lt;img src=&#34;https://tobiaskley.de/images/news/2026-09-30-goto-gauss.jpg&#34; alt=&#34;Yuichi Goto und Tobias Kley vor dem Grabmal von Carl Friedrich Gauß in Göttingen&#34; width=&#34;450&#34;&gt;&#xA;&lt;p&gt;&lt;em&gt;Mit Yuichi Goto am Grab von Carl Friedrich Gauß in Göttingen: ein Muss für alle, die Statistik betreiben und die Stadt besuchen, und ein passender Ort für zwei Statistiker, die sich damit beschäftigen, was passiert, wenn Daten nicht gaußverteilt sind.&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Eingeladener Vortrag, Statistische Woche 2026, Essen</title>
+				<link>https://tobiaskley.de/de/news/2026/09/talk-statistische-woche/</link>
+				<pubDate>Thu, 10 Sep 2026 15:00:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2026/09/talk-statistische-woche/</guid>
+				<description>&lt;p&gt;Ich war einer der eingeladenen Vortragenden der &lt;a href=&#34;https://statistische-woche.de/&#34;&gt;Statistischen Woche 2026&lt;/a&gt;, die vom 8. bis 11. September 2026 an der Universität Duisburg-Essen stattfand. In der Session &lt;i lang=&#34;en&#34;&gt;Statistical Theory and Methods&lt;/i&gt; habe ich &lt;i lang=&#34;en&#34;&gt;Spectral Mean Estimators of Time Series: Finite Sample Distributional Approximations&lt;/i&gt; vorgestellt, eine gemeinsame Arbeit mit &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt; und &lt;a href=&#34;https://www.mas.ucy.ac.cy/stathisp/&#34;&gt;Efstathios Paparoditis&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;https://tobiaskley.de/images/news/2026-09-10-statistische-woche-full.jpg&#34; alt=&#34;Flagge der Statistischen Woche an der Universität Duisburg-Essen&#34; width=&#34;450&#34;&gt;</description>
+			</item>
+			<item>
+				<title>Vortrag, Workshop on Stein&#39;s Method and Networks, Oxford</title>
+				<link>https://tobiaskley.de/de/news/2026/07/talk-oxford/</link>
+				<pubDate>Fri, 03 Jul 2026 10:30:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2026/07/talk-oxford/</guid>
+				<description>&lt;p&gt;Vom 29. Juni bis 3. Juli 2026 habe ich am &lt;a href=&#34;https://sites.google.com/view/oxford-workshop-stein-networks/home&#34;&gt;Workshop on Stein&amp;rsquo;s Method and Networks&lt;/a&gt; am Department of Statistics der University of Oxford teilgenommen. &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt; und ich haben unsere gemeinsame Arbeit mit &lt;a href=&#34;https://www.mas.ucy.ac.cy/stathisp/&#34;&gt;Efstathios Paparoditis&lt;/a&gt; in zwei aufeinanderfolgenden Vorträgen vorgestellt: Andreas sprach über &lt;i lang=&#34;en&#34;&gt;Finite sample distributional approximations for spectral mean estimators of time series&lt;/i&gt;, ich anschließend über &lt;i lang=&#34;en&#34;&gt;Finite sample distributional approximations for spectral density estimators&lt;/i&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;https://tobiaskley.de/images/news/2026-07-03-oxford.jpg&#34; alt=&#34;Tobias Kley und Andreas Anastasiou vor der Projektionsleinwand im Department of Statistics, University of Oxford&#34; width=&#34;450&#34;&gt;&#xA;&lt;p&gt;&lt;em&gt;Mit Andreas Anastasiou nach unseren Vorträgen.&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vortrag an der Universität Zypern</title>
+				<link>https://tobiaskley.de/de/news/2025/11/talk-u-cyprus/</link>
+				<pubDate>Wed, 12 Nov 2025 11:00:00 +0100</pubDate>
+				<guid>https://tobiaskley.de/de/news/2025/11/talk-u-cyprus/</guid>
+				<description>&lt;p&gt;Ich habe heute im Seminar des &lt;a href=&#34;https://www.ucy.ac.cy/mas/?lang=en&#34;&gt;Department of Mathematics and Statistics&lt;/a&gt; der Universität Zypern über „&lt;span lang=&#34;en&#34;&gt;Wasserstein distance bounds for spectral means of stationary time series&lt;/span&gt;“ vorgetragen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Artikel angenommen, Journal of the Royal Statistical Society: Series B</title>
+				<link>https://tobiaskley.de/de/news/2025/05/paper-accepted/</link>
+				<pubDate>Wed, 07 May 2025 08:00:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2025/05/paper-accepted/</guid>
+				<description>&lt;p&gt;Der Artikel &lt;a href=&#34;https://arxiv.org/abs/2402.06915&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Detection and inference of changes in high-dimensional linear regression with non-sparse structures&lt;/span&gt;&lt;/a&gt; wurde heute vom &lt;a href=&#34;https://academic.oup.com/jrsssb&#34;&gt;Journal of the Royal Statistical Society: Series B&lt;/a&gt; zur Veröffentlichung angenommen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vortrag auf der CMStatistics</title>
+				<link>https://tobiaskley.de/de/news/2024/12/talk-cmstatistics/</link>
+				<pubDate>Sun, 15 Dec 2024 18:00:00 +0100</pubDate>
+				<guid>https://tobiaskley.de/de/news/2024/12/talk-cmstatistics/</guid>
+				<description>&lt;p&gt;Ich habe heute auf der &lt;a href=&#34;https://www.cmstatistics.org/CFECMStatistics2024/&#34;&gt;18th International Conference on Computational and Financial Econometrics (CFE) and Computational and Methodological Statistics (CMStatistics)&lt;/a&gt; in der Session CO236 &lt;i lang=&#34;en&#34;&gt;Recent advances in machine learning in econometrics&lt;/i&gt; über &lt;a href=&#34;https://arxiv.org/abs/2409.08863&#34;&gt;Change point analysis with irregular signals&lt;/a&gt; vorgetragen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vortrag an der Universität Zypern</title>
+				<link>https://tobiaskley.de/de/news/2024/10/talk-u-cyprus/</link>
+				<pubDate>Wed, 02 Oct 2024 11:00:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2024/10/talk-u-cyprus/</guid>
+				<description>&lt;p&gt;Ich habe heute im Seminar des &lt;a href=&#34;https://www.ucy.ac.cy/mas/?lang=en&#34;&gt;Department of Mathematics and Statistics&lt;/a&gt; der Universität Zypern über &lt;a href=&#34;https://arxiv.org/abs/2409.08863&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Change point analysis with irregular signals&lt;/span&gt;&lt;/a&gt; vorgetragen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Artikel angenommen, Annals of Statistics</title>
+				<link>https://tobiaskley.de/de/news/2024/09/paper-accepted/</link>
+				<pubDate>Wed, 11 Sep 2024 15:00:00 +0200</pubDate>
+				<guid>https://tobiaskley.de/de/news/2024/09/paper-accepted/</guid>
+				<description>&lt;p&gt;Der Artikel &lt;a href=&#34;https://arxiv.org/abs/2409.08863&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Change point analysis with irregular signals&lt;/span&gt;&lt;/a&gt; wurde heute von den &lt;a href=&#34;https://imstat.org/journals-and-publications/annals-of-statistics/annals-of-statistics-future-papers/&#34;&gt;Annals of Statistics&lt;/a&gt; zur Veröffentlichung angenommen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Barrierefreiheit</title>
+				<link>https://tobiaskley.de/de/accessibility/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tobiaskley.de/de/accessibility/</guid>
+				<description>&lt;p&gt;Diese Website soll für alle nutzbar sein, ob mit Screenreader, nur mit der Tastatur oder stark vergrößert.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Standard.&lt;/strong&gt; Ziel sind die Web Content Accessibility Guidelines (WCAG) 2.2, Stufe AA. Die Website besteht aus schlichtem HTML mit klarer Struktur, funktioniert ohne JavaScript, lädt keine Schriften oder Skripte von fremden Servern (einzige Verbindung nach außen ist die anonyme Besuchszählung, siehe &lt;a href=&#34;https://tobiaskley.de/de/privacy/&#34;&gt;Datenschutz&lt;/a&gt;) und wird automatisiert auf häufige Barrieren geprüft, etwa zu geringe Kontraste, unbeschriftete Links und Schaltflächen, fehlende Alternativtexte und Seiten, die sich nicht vergrößern lassen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Bio</title>
+				<link>https://tobiaskley.de/de/bio/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tobiaskley.de/de/bio/</guid>
+				<description>&lt;p&gt;Ich bin mathematischer Statistiker am Institut für Mathematische Stochastik der Universität Göttingen. Seit 2020 habe ich dort eine unbefristete Stelle in Forschung und Lehre und koordiniere die Lehre des Instituts.&lt;/p&gt;&#xA;&lt;p&gt;Vor meiner Zeit in Göttingen war ich Lecturer in Statistical Science an der University of Bristol, wo ich außerdem das EPSRC Centre for Doctoral Training in Computational Statistics and Data Science (COMPASS) mitgeleitet habe. Davor war ich Postdoktorand an der London School of Economics und wissenschaftlicher Mitarbeiter an der Ruhr-Universität Bochum.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Datenschutzerklärung</title>
+				<link>https://tobiaskley.de/de/privacy/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tobiaskley.de/de/privacy/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Verantwortlich:&lt;/strong&gt; Dr. Tobias Kley, siehe &lt;a href=&#34;https://tobiaskley.de/de/impressum/&#34;&gt;Impressum&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Was verarbeitet wird.&lt;/strong&gt; Diese Website wird von GitHub, Inc. (USA) gehostet, das die IP-Adressen der Besucherinnen und Besucher zu Sicherheitszwecken protokolliert. Wenn Sie mir eine E-Mail schreiben, verwende ich Ihre Adresse und Nachricht nur, um zu antworten. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt im Betrieb dieser Website und in der Beantwortung von Anfragen. Die Übermittlung in die USA erfolgt auf Grundlage des EU-U.S. Data Privacy Framework. GitHub speichert die Protokolle gemäß seinem &lt;a href=&#34;https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement&#34;&gt;Privacy Statement&lt;/a&gt;; E-Mails lösche ich, wenn sie nicht mehr benötigt werden.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Forschung</title>
+				<link>https://tobiaskley.de/de/research/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tobiaskley.de/de/research/</guid>
+				<description>&lt;p&gt;Zeitreihen, also über die Zeit beobachtete Daten, begegnen uns in Wissenschaft, Ökonomie und Finanzwirtschaft. Klassische Methoden für sie beruhen auf Annahmen, die reale Daten oft verletzen: dass sich die Dynamik über die Zeit nicht ändert, dass die Daten normalverteilt sind oder dass die Stichproben groß genug sind, damit asymptotische Näherungen verlässlich sind. In meiner Forschung geht es darum, Methoden zu entwickeln, die ohne diese Annahmen auskommen, zu beweisen, wann und wie gut neue und etablierte Methoden funktionieren, und sie in Software umzusetzen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Impressum</title>
+				<link>https://tobiaskley.de/de/impressum/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tobiaskley.de/de/impressum/</guid>
+				<description>&lt;p&gt;Dr. Tobias Kley&lt;br&gt;&#xA;Institut für Mathematische Stochastik&lt;br&gt;&#xA;Goldschmidtstr. 7&lt;br&gt;&#xA;37077 Göttingen&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Lehre</title>
+				<link>https://tobiaskley.de/de/teaching/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tobiaskley.de/de/teaching/</guid>
+				<description>&lt;p&gt;In der Statistiklehre möchte ich, dass Studierende die Konzepte hinter den Methoden verstehen, Neugier auf das Fach entwickeln und kritisch denken lernen. Sie sollen sowohl die allgemeine Strategie für eine Art von Problem sehen als auch die konkreten Schritte für das Problem, das vor ihnen liegt.&lt;/p&gt;&#xA;&lt;p&gt;Meine Studierenden kommen aus sehr unterschiedlichen Fächern, deshalb bereite ich mich mit Blick auf das Publikum vor: Dieselbe Idee führe ich für Studierende der Mathematik, der Informatik oder der Psychologie unterschiedlich ein. Wo immer möglich, arbeite ich mit echten Daten, ermutige zu Fragen in und außerhalb der Veranstaltung und passe meine Kurse anhand der Rückmeldungen der Studierenden an.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Netzwerk</title>
+				<link>https://tobiaskley.de/de/network/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tobiaskley.de/de/network/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Präsentationen</title>
+				<link>https://tobiaskley.de/de/talks/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tobiaskley.de/de/talks/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Publikationen</title>
+				<link>https://tobiaskley.de/de/publications/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tobiaskley.de/de/publications/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Zum Einsatz von KI</title>
+				<link>https://tobiaskley.de/de/ai-use/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tobiaskley.de/de/ai-use/</guid>
+				<description>&lt;p&gt;Diese Website ist mit Unterstützung von KI-Werkzeugen entstanden, vor allem Claude (Anthropic). Die KI hat beim Entwurf der Texte und ihrer englischen bzw. deutschen Fassungen geholfen, bei Gestaltung und Programmierung der Website sowie bei den Abbildungen auf den Forschungskacheln und der Karte. Diese werden per Code aus Formeln und öffentlichen Kartendaten gezeichnet und nicht als Bilder generiert. Die Fotos sind nicht KI-generiert. Ich prüfe alle Inhalte und trage die Verantwortung dafür.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

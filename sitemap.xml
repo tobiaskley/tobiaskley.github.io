@@ -1,18 +1,43 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-	
-		<sitemap>
-			<loc>https://tobiaskley.de/en/sitemap.xml</loc>
-			
-				<lastmod>2026-09-30T11:15:00+02:00</lastmod>
-			
-		</sitemap>
-	
-		<sitemap>
-			<loc>https://tobiaskley.de/de/sitemap.xml</loc>
-			
-				<lastmod>2026-09-30T11:15:00+02:00</lastmod>
-			
-		</sitemap>
-	
-</sitemapindex>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://tobiaskley.de/news/</loc><lastmod>2026-09-30T11:15:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/"/></url>
+<url><loc>https://tobiaskley.de/</loc><lastmod>2026-09-30T11:15:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/"/></url>
+<url><loc>https://tobiaskley.de/news/2026/09/visitor-goto/</loc><lastmod>2026-09-30T11:15:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2026/09/visitor-goto/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2026/09/visitor-goto/"/></url>
+<url><loc>https://tobiaskley.de/news/2026/09/talk-statistische-woche/</loc><lastmod>2026-09-10T15:00:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2026/09/talk-statistische-woche/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2026/09/talk-statistische-woche/"/></url>
+<url><loc>https://tobiaskley.de/news/2026/07/talk-oxford/</loc><lastmod>2026-07-03T10:30:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2026/07/talk-oxford/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2026/07/talk-oxford/"/></url>
+<url><loc>https://tobiaskley.de/news/2025/11/talk-u-cyprus/</loc><lastmod>2025-11-12T11:00:00+01:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2025/11/talk-u-cyprus/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2025/11/talk-u-cyprus/"/></url>
+<url><loc>https://tobiaskley.de/news/2025/05/paper-accepted/</loc><lastmod>2025-05-07T08:00:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2025/05/paper-accepted/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2025/05/paper-accepted/"/></url>
+<url><loc>https://tobiaskley.de/news/2024/12/talk-cmstatistics/</loc><lastmod>2024-12-15T18:00:00+01:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2024/12/talk-cmstatistics/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2024/12/talk-cmstatistics/"/></url>
+<url><loc>https://tobiaskley.de/news/2024/10/talk-u-cyprus/</loc><lastmod>2024-10-02T11:00:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2024/10/talk-u-cyprus/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2024/10/talk-u-cyprus/"/></url>
+<url><loc>https://tobiaskley.de/news/2024/09/paper-accepted/</loc><lastmod>2024-09-11T15:00:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2024/09/paper-accepted/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2024/09/paper-accepted/"/></url>
+<url><loc>https://tobiaskley.de/ai-use/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/ai-use/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/ai-use/"/></url>
+<url><loc>https://tobiaskley.de/accessibility/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/accessibility/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/accessibility/"/></url>
+<url><loc>https://tobiaskley.de/bio/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/bio/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/bio/"/></url>
+<url><loc>https://tobiaskley.de/impressum/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/impressum/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/impressum/"/></url>
+<url><loc>https://tobiaskley.de/network/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/network/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/network/"/></url>
+<url><loc>https://tobiaskley.de/privacy/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/privacy/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/privacy/"/></url>
+<url><loc>https://tobiaskley.de/publications/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/publications/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/publications/"/></url>
+<url><loc>https://tobiaskley.de/research/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/research/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/research/"/></url>
+<url><loc>https://tobiaskley.de/talks/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/talks/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/talks/"/></url>
+<url><loc>https://tobiaskley.de/teaching/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/teaching/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/teaching/"/></url>
+<url><loc>https://tobiaskley.de/de/news/2026/09/visitor-goto/</loc><lastmod>2026-09-30T11:15:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2026/09/visitor-goto/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2026/09/visitor-goto/"/></url>
+<url><loc>https://tobiaskley.de/de/news/</loc><lastmod>2026-09-30T11:15:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/"/></url>
+<url><loc>https://tobiaskley.de/de/</loc><lastmod>2026-09-30T11:15:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/"/></url>
+<url><loc>https://tobiaskley.de/de/news/2026/09/talk-statistische-woche/</loc><lastmod>2026-09-10T15:00:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2026/09/talk-statistische-woche/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2026/09/talk-statistische-woche/"/></url>
+<url><loc>https://tobiaskley.de/de/news/2026/07/talk-oxford/</loc><lastmod>2026-07-03T10:30:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2026/07/talk-oxford/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2026/07/talk-oxford/"/></url>
+<url><loc>https://tobiaskley.de/de/news/2025/11/talk-u-cyprus/</loc><lastmod>2025-11-12T11:00:00+01:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2025/11/talk-u-cyprus/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2025/11/talk-u-cyprus/"/></url>
+<url><loc>https://tobiaskley.de/de/news/2025/05/paper-accepted/</loc><lastmod>2025-05-07T08:00:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2025/05/paper-accepted/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2025/05/paper-accepted/"/></url>
+<url><loc>https://tobiaskley.de/de/news/2024/12/talk-cmstatistics/</loc><lastmod>2024-12-15T18:00:00+01:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2024/12/talk-cmstatistics/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2024/12/talk-cmstatistics/"/></url>
+<url><loc>https://tobiaskley.de/de/news/2024/10/talk-u-cyprus/</loc><lastmod>2024-10-02T11:00:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2024/10/talk-u-cyprus/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2024/10/talk-u-cyprus/"/></url>
+<url><loc>https://tobiaskley.de/de/news/2024/09/paper-accepted/</loc><lastmod>2024-09-11T15:00:00+02:00</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/news/2024/09/paper-accepted/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/news/2024/09/paper-accepted/"/></url>
+<url><loc>https://tobiaskley.de/de/accessibility/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/accessibility/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/accessibility/"/></url>
+<url><loc>https://tobiaskley.de/de/bio/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/bio/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/bio/"/></url>
+<url><loc>https://tobiaskley.de/de/privacy/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/privacy/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/privacy/"/></url>
+<url><loc>https://tobiaskley.de/de/research/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/research/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/research/"/></url>
+<url><loc>https://tobiaskley.de/de/impressum/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/impressum/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/impressum/"/></url>
+<url><loc>https://tobiaskley.de/de/teaching/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/teaching/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/teaching/"/></url>
+<url><loc>https://tobiaskley.de/de/network/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/network/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/network/"/></url>
+<url><loc>https://tobiaskley.de/de/talks/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/talks/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/talks/"/></url>
+<url><loc>https://tobiaskley.de/de/publications/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/publications/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/publications/"/></url>
+<url><loc>https://tobiaskley.de/de/ai-use/</loc><xhtml:link rel="alternate" hreflang="en" href="https://tobiaskley.de/ai-use/"/><xhtml:link rel="alternate" hreflang="de" href="https://tobiaskley.de/de/ai-use/"/></url>
+</urlset>

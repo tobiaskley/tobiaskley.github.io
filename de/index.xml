@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Wed, 30 Sep 2026 11:15:00 +0200</lastBuildDate>
+			<lastBuildDate>Wed, 16 Dec 2026 18:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://tobiaskley.de/de/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Forschungsaufenthalt in Zypern</title>
+				<link>https://tobiaskley.de/de/news/2026/12/visit-cyprus/</link>
+				<pubDate>Wed, 16 Dec 2026 18:00:00 +0100</pubDate>
+				<guid>https://tobiaskley.de/de/news/2026/12/visit-cyprus/</guid>
+				<description>&lt;img src=&#34;https://tobiaskley.de/images/news/2026-12-16-cyprus-group.jpg&#34; alt=&#34;Efstathios Paparoditis, Tobias Kley und Andreas Anastasiou am Department of Mathematics and Statistics der Universität Zypern&#34; width=&#34;1440&#34; height=&#34;810&#34;&gt;&#xA;&lt;p&gt;&lt;em&gt;Mit Efstathios Paparoditis (links) und Andreas Anastasiou (rechts) am &lt;span lang=&#34;en&#34;&gt;Department of Mathematics and Statistics&lt;/span&gt; der Universität Zypern.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Vom 10. bis 16. Dezember 2026 war ich in Nikosia, um mit &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt; und &lt;a href=&#34;https://www.academyofcyprus.cy/en/meli/taxi-thetikon-epistimon-a-taxi/stathis-paparoditis/&#34;&gt;Efstathios Paparoditis&lt;/a&gt; zu arbeiten, am &lt;a href=&#34;https://www.ucy.ac.cy/mas/?lang=en&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Department of Mathematics and Statistics&lt;/span&gt;&lt;/a&gt; der Universität Zypern und an der &lt;a href=&#34;https://www.academyofcyprus.cy/&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Cyprus Academy of Sciences, Letters and Arts&lt;/span&gt;&lt;/a&gt;. Wir haben unsere gemeinsame Arbeit zur Steinschen Methode für Zeitreihen fortgesetzt, insbesondere zu Normalapproximationen für Schätzer spektraler Mittelwerte, und sind gut vorangekommen.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Gast: Yuichi Goto, Kyushu University</title>
 				<link>https://tobiaskley.de/de/news/2026/09/visitor-goto/</link>

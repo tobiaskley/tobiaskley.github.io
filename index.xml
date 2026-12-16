@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Wed, 30 Sep 2026 11:15:00 +0200</lastBuildDate>
+			<lastBuildDate>Wed, 16 Dec 2026 18:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://tobiaskley.de/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Research visit to Cyprus</title>
+				<link>https://tobiaskley.de/news/2026/12/visit-cyprus/</link>
+				<pubDate>Wed, 16 Dec 2026 18:00:00 +0100</pubDate>
+				<guid>https://tobiaskley.de/news/2026/12/visit-cyprus/</guid>
+				<description>&lt;img src=&#34;https://tobiaskley.de/images/news/2026-12-16-cyprus-group.jpg&#34; alt=&#34;Efstathios Paparoditis, Tobias Kley and Andreas Anastasiou at the Department of Mathematics and Statistics, University of Cyprus&#34; width=&#34;1440&#34; height=&#34;810&#34;&gt;&#xA;&lt;p&gt;&lt;em&gt;With Efstathios Paparoditis (left) and Andreas Anastasiou (right) at the Department of Mathematics and Statistics, University of Cyprus.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;From 10 to 16 December 2026, I was in Nicosia to work with &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt; and &lt;a href=&#34;https://www.academyofcyprus.cy/en/meli/taxi-thetikon-epistimon-a-taxi/stathis-paparoditis/&#34;&gt;Efstathios Paparoditis&lt;/a&gt;, at the &lt;a href=&#34;https://www.ucy.ac.cy/mas/?lang=en&#34;&gt;Department of Mathematics and Statistics&lt;/a&gt; of the University of Cyprus and at the &lt;a href=&#34;https://www.academyofcyprus.cy/&#34;&gt;Cyprus Academy of Sciences, Letters and Arts&lt;/a&gt;. We continued our joint work on Stein&amp;rsquo;s method for time series, in particular on normal approximations for spectral mean estimators, and made good progress.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Visitor: Yuichi Goto, Kyushu University</title>
 				<link>https://tobiaskley.de/news/2026/09/visitor-goto/</link>

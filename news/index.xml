@@ -10,11 +10,18 @@
 		
 		
 		
-			<lastBuildDate>Wed, 16 Dec 2026 18:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://tobiaskley.de/news/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Research visit to Cyprus</title>
+				<title>Paper accepted, Journal of Time Series Analysis</title>
+				<link>https://tobiaskley.de/news/2026/12/paper-accepted/</link>
+				<pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>https://tobiaskley.de/news/2026/12/paper-accepted/</guid>
+				<description>&lt;p&gt;The paper &lt;em&gt;Uniform quantitative central limit theorems for empirical auto- and cross-covariances under increasing dependence&lt;/em&gt;, joint work with Christoph Barth and &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt;, has been accepted by the &lt;a href=&#34;https://onlinelibrary.wiley.com/journal/14679892&#34;&gt;Journal of Time Series Analysis&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Research visit, University of Cyprus</title>
 				<link>https://tobiaskley.de/news/2026/12/visit-cyprus/</link>
 				<pubDate>Wed, 16 Dec 2026 18:00:00 +0100</pubDate>
 				<guid>https://tobiaskley.de/news/2026/12/visit-cyprus/</guid>
@@ -32,7 +39,7 @@
 				<link>https://tobiaskley.de/news/2026/09/talk-statistische-woche/</link>
 				<pubDate>Thu, 10 Sep 2026 15:00:00 +0200</pubDate>
 				<guid>https://tobiaskley.de/news/2026/09/talk-statistische-woche/</guid>
-				<description>&lt;p&gt;I was one of the invited speakers at the &lt;a href=&#34;https://statistische-woche.de/&#34;&gt;Statistische Woche 2026&lt;/a&gt;, held at the University of Duisburg-Essen from 8 to 11 September 2026. In the session &lt;em&gt;Statistical Theory and Methods&lt;/em&gt;, I presented &lt;em&gt;Spectral Mean Estimators of Time Series: Finite Sample Distributional Approximations&lt;/em&gt;, joint work with &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt; and &lt;a href=&#34;https://www.mas.ucy.ac.cy/stathisp/&#34;&gt;Efstathios Paparoditis&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;https://tobiaskley.de/images/news/2026-09-10-statistische-woche-full.jpg&#34; alt=&#34;Flag of the Statistische Woche at the University of Duisburg-Essen&#34; width=&#34;450&#34;&gt;</description>
+				<description>&lt;p&gt;I was one of the invited speakers at the &lt;a href=&#34;https://statistische-woche.de/&#34;&gt;Statistische Woche 2026&lt;/a&gt;, held at the University of Duisburg-Essen from 8 to 11 September 2026. In the session &lt;em&gt;Statistical Theory and Methods&lt;/em&gt;, I presented &lt;em&gt;Spectral mean estimators of time series: Finite sample distributional approximations&lt;/em&gt;, joint work with &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt; and &lt;a href=&#34;https://www.mas.ucy.ac.cy/stathisp/&#34;&gt;Efstathios Paparoditis&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;https://tobiaskley.de/images/news/2026-09-10-statistische-woche-full.jpg&#34; alt=&#34;Flag of the Statistische Woche at the University of Duisburg-Essen&#34; width=&#34;450&#34;&gt;</description>
 			</item>
 			<item>
 				<title>Talk given, Workshop on Stein&#39;s Method and Networks, Oxford</title>
@@ -74,7 +81,7 @@
 				<link>https://tobiaskley.de/news/2024/09/paper-accepted/</link>
 				<pubDate>Wed, 11 Sep 2024 15:00:00 +0200</pubDate>
 				<guid>https://tobiaskley.de/news/2024/09/paper-accepted/</guid>
-				<description>&lt;p&gt;The paper &lt;a href=&#34;https://arxiv.org/abs/2409.08863&#34;&gt;Change point analysis with irregular signals&lt;/a&gt; has been accepted by the &lt;a href=&#34;https://imstat.org/journals-and-publications/annals-of-statistics/annals-of-statistics-future-papers/&#34;&gt;Annals of Statistics&lt;/a&gt; today.&lt;/p&gt;</description>
+				<description>&lt;p&gt;The paper &lt;a href=&#34;https://doi.org/10.1214/24-AOS2451&#34;&gt;Change-point analysis with irregular signals&lt;/a&gt; has been accepted by the &lt;a href=&#34;https://imstat.org/journals-and-publications/annals-of-statistics/annals-of-statistics-future-papers/&#34;&gt;Annals of Statistics&lt;/a&gt; today.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

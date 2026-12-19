@@ -10,11 +10,18 @@
 		
 		
 		
-			<lastBuildDate>Wed, 16 Dec 2026 18:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="https://tobiaskley.de/de/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Forschungsaufenthalt in Zypern</title>
+				<title>Artikel angenommen, Journal of Time Series Analysis</title>
+				<link>https://tobiaskley.de/de/news/2026/12/paper-accepted/</link>
+				<pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>https://tobiaskley.de/de/news/2026/12/paper-accepted/</guid>
+				<description>&lt;p&gt;Der Artikel &lt;i lang=&#34;en&#34;&gt;Uniform quantitative central limit theorems for empirical auto- and cross-covariances under increasing dependence&lt;/i&gt;, eine gemeinsame Arbeit mit Christoph Barth und &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt;, wurde vom &lt;a href=&#34;https://onlinelibrary.wiley.com/journal/14679892&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Journal of Time Series Analysis&lt;/span&gt;&lt;/a&gt; zur Veröffentlichung angenommen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Forschungsaufenthalt, Universität Zypern</title>
 				<link>https://tobiaskley.de/de/news/2026/12/visit-cyprus/</link>
 				<pubDate>Wed, 16 Dec 2026 18:00:00 +0100</pubDate>
 				<guid>https://tobiaskley.de/de/news/2026/12/visit-cyprus/</guid>
@@ -32,7 +39,7 @@
 				<link>https://tobiaskley.de/de/news/2026/09/talk-statistische-woche/</link>
 				<pubDate>Thu, 10 Sep 2026 15:00:00 +0200</pubDate>
 				<guid>https://tobiaskley.de/de/news/2026/09/talk-statistische-woche/</guid>
-				<description>&lt;p&gt;Ich war einer der eingeladenen Vortragenden der &lt;a href=&#34;https://statistische-woche.de/&#34;&gt;Statistischen Woche 2026&lt;/a&gt;, die vom 8. bis 11. September 2026 an der Universität Duisburg-Essen stattfand. In der Session &lt;i lang=&#34;en&#34;&gt;Statistical Theory and Methods&lt;/i&gt; habe ich &lt;i lang=&#34;en&#34;&gt;Spectral Mean Estimators of Time Series: Finite Sample Distributional Approximations&lt;/i&gt; vorgestellt, eine gemeinsame Arbeit mit &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt; und &lt;a href=&#34;https://www.mas.ucy.ac.cy/stathisp/&#34;&gt;Efstathios Paparoditis&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;https://tobiaskley.de/images/news/2026-09-10-statistische-woche-full.jpg&#34; alt=&#34;Flagge der Statistischen Woche an der Universität Duisburg-Essen&#34; width=&#34;450&#34;&gt;</description>
+				<description>&lt;p&gt;Ich war einer der eingeladenen Vortragenden der &lt;a href=&#34;https://statistische-woche.de/&#34;&gt;Statistischen Woche 2026&lt;/a&gt;, die vom 8. bis 11. September 2026 an der Universität Duisburg-Essen stattfand. In der Session &lt;i lang=&#34;en&#34;&gt;Statistical Theory and Methods&lt;/i&gt; habe ich &lt;i lang=&#34;en&#34;&gt;Spectral mean estimators of time series: Finite sample distributional approximations&lt;/i&gt; vorgestellt, eine gemeinsame Arbeit mit &lt;a href=&#34;https://www.andreasanastasiou-statistics.com/&#34;&gt;Andreas Anastasiou&lt;/a&gt; und &lt;a href=&#34;https://www.mas.ucy.ac.cy/stathisp/&#34;&gt;Efstathios Paparoditis&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;https://tobiaskley.de/images/news/2026-09-10-statistische-woche-full.jpg&#34; alt=&#34;Flagge der Statistischen Woche an der Universität Duisburg-Essen&#34; width=&#34;450&#34;&gt;</description>
 			</item>
 			<item>
 				<title>Vortrag, Workshop on Stein&#39;s Method and Networks, Oxford</title>
@@ -74,7 +81,7 @@
 				<link>https://tobiaskley.de/de/news/2024/09/paper-accepted/</link>
 				<pubDate>Wed, 11 Sep 2024 15:00:00 +0200</pubDate>
 				<guid>https://tobiaskley.de/de/news/2024/09/paper-accepted/</guid>
-				<description>&lt;p&gt;Der Artikel &lt;a href=&#34;https://arxiv.org/abs/2409.08863&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Change point analysis with irregular signals&lt;/span&gt;&lt;/a&gt; wurde heute von den &lt;a href=&#34;https://imstat.org/journals-and-publications/annals-of-statistics/annals-of-statistics-future-papers/&#34;&gt;Annals of Statistics&lt;/a&gt; zur Veröffentlichung angenommen.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Der Artikel &lt;a href=&#34;https://doi.org/10.1214/24-AOS2451&#34;&gt;&lt;span lang=&#34;en&#34;&gt;Change-point analysis with irregular signals&lt;/span&gt;&lt;/a&gt; wurde heute von den &lt;a href=&#34;https://imstat.org/journals-and-publications/annals-of-statistics/annals-of-statistics-future-papers/&#34;&gt;Annals of Statistics&lt;/a&gt; zur Veröffentlichung angenommen.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Barrierefreiheit</title>
